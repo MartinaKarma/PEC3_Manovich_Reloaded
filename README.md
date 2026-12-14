@@ -3,7 +3,7 @@
 ### Redescobrint la hibridació  
 Autor/a: Martina Cortés Palacios
 
-Assignatura: Cultura Digital - Universitat Oberta de Catalunya (UOC)
+Assignatura: Cultura Digital 
 
 Repositori: PAC3_Manovich_Reloaded
 
