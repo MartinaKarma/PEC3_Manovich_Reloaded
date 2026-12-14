@@ -28,22 +28,50 @@ El VTubing *(Virtual YouTubing)* és la pràctica de creadors (independents o d'
 En una sessió de VTubing no conviuen simplement un dibuix i una veu; s'hi entrellacen diversos mitjans i pràctiques culturals dins d'un mateix entorn de programari. En primer lloc hi ha **l'estètica i la il·lustració de l'anime**, descomposta en múltiples capes (cabells, ulls, boca, roba, accessoris) preparades per moure's i deformar-se. En segon lloc hi ha **la captura de moviment i expressió facial**, mitjançant càmeres web, sensors o dispositius que registren gestos, inclinacions del cap, parpellejos o modulació vocal. En tercer lloc hi ha **el streaming en directe i els videojocs o la música**, que aporten ritme narratiu, escenaris compartits i situacions imprevisibles. Finalment, tot això es desplega sobre **la interfície de comunitat** (el xat en viu, les alertes, les enquestes i les respostes immediates), que converteix l'audiència en un agent actiu dins del mateix flux de transmissió.
 
 ### Lectura amb "les ulleres de Manovich"
-Si observem el VTubing amb les ulleres de Manovich, el primer que cal destacar és la diferència entre hibridació i multimèdia. Si una emissió es limités a encabir un vídeo pregravat d'anime i una columna de xat un al costat de l'altra, tindríem una juxtaposició multimèdia. El que fa que el VTubing sigui híbrid és que el programari integra les dinàmiques de l'animació de personatges, el control en directe i la interacció d'interfície dins d'un mateix sistema continu: la reacció del personatge i el diàleg amb el públic formen part d'una mateixa escena en construcció.
-El format es basa en la transcodificació i el metamèdia: els gestos i la veu es converteixen en dades numèriques dins del programari i tornen a la pantalla com a animació, de manera que tot queda manipulable per regles i algoritmes. També mostra variabilitat —cada directe és diferent segons el joc, la conversa i el públic— i modularitat, ja que el model es construeix amb mòduls i paràmetres (expressions, gestos, elements visuals) activables en temps real.
+Si observem el VTubing amb les ulleres de Manovich, el primer que cal destacar és la diferència entre **hibridació i multimèdia**. Si una emissió es limités a encabir un vídeo pregravat d'anime i una columna de xat un al costat de l'altra, tindríem una juxtaposició multimèdia. El que fa que el VTubing sigui híbrid és que el programari integra les dinàmiques de l'animació de personatges, el control en directe i la interacció d'interfície dins d'un mateix sistema continu: la reacció del personatge i el diàleg amb el públic formen part d'una mateixa escena en construcció.
+El format es basa en la **transcodificació** i el **metamèdia**: els gestos i la veu es converteixen en dades numèriques dins del programari i tornen a la pantalla com a animació, de manera que tot queda manipulable per regles i algoritmes. També mostra **variabilitat** (cada directe és diferent segons el joc, la conversa i el públic) i **modularitat**, ja que el model es construeix amb mòduls i paràmetres (expressions, gestos, elements visuals) activables en temps real.
 
 ### Mirada personal i multimèdia
-Com a espectadora, el que em resulta més fascinant (i alhora més ambigu) del VTubing és la tensió entre artificialitat i proximitat. D'una banda, el personatge és un constructe gràfic i tecnològic evident; d'altra banda, la continuïtat de la veu, l'humor i l'escolta activa al xat genera un vincle molt proper amb el fandom. Tanmateix, aquesta mediació del programari també pot suavitzar els límits de l'autenticitat i reforçar dinàmiques d'atenció i comunitat molt lligades a l'economia de les plataformes.
+Com a espectadora, el que em resulta més fascinant (i alhora més ambigu) del VTubing és la tensió entre **artificialitat i proximitat**. D'una banda, el personatge és un constructe gràfic i tecnològic evident; d'altra banda, la continuïtat de la veu, l'humor i l'escolta activa al xat genera un vincle molt proper amb el fandom. Tanmateix, aquesta mediació del programari també pot suavitzar els límits de l'autenticitat i reforçar dinàmiques d'atenció i comunitat molt lligades a l'economia de les plataformes.
 
 Recurs multimèdia suggerit: [Exemple de com la Vtuber akayaps va fer-se el seu primer model](https://www.youtube.com/watch?v=AbIo8aKN4fA) (per consultar el funcionament de l'animació en capes de personatges 2D) i [Enllaç a IronMouse, guanyadora del premi de VTubing del 2026](https://www.twitch.tv/ironmouse) (com a exemple de vtuber famosa).
 
 ## Cas 2: Animació híbrida 2D/3D a l'anime contemporani (*Kimetsu no Yaiba: The Movie – Infinity Castle*)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+### Presentació de l'obra i el repte espacial
+Per al segon cas analitzo ***Kimetsu no Yaiba: The Movie – Infinity Castle (2025)***, produïda per l'estudi **ufotable** i dirigida per Haruo Sotozaki. La pel·lícula no només se situa molt després de la publicació d'El software toma el mando, sinó que planteja un repte visual idoni per pensar la hibridació contemporània: la construcció i el recorregut cinematogràfic pel **Castell Infinit**, un espai laberíntic, vertical i en transformació constant on es desenvolupen seqüències d'acció d'alta intensitat. En una estructura espacial tan densa i canviant, mantenir la coherència de perspectiva, la profunditat i el ritme dramàtic sense perdre l'expressivitat pròpia de l'anime exigeix un treball estret entre la planificació espacial i el programari de producció visual.
+
+### Fusió de tècniques i flux de treball
+El treball d'ufotable en una producció d'aquestes característiques exemplifica com es fonen disciplines que abans estaven molt més separades. En el procés conviuen **el modelat i l'animació 3D** (útils per estructurar escenaris arquitectònics complexos, simular moviments de càmera dinàmics o establir referències espacials precises), **el dibuix i l'animació de personatges i el departament de fotografia i composició digital**, que integra capes, llums, ombres, profunditat de camp i efectes visuals. En lloc de deixar el 3D com un bloc visual rígid o desconnectat, el flux de treball busca que el moviment de càmera, la il·luminació i els efectes dialoguin amb l'expressivitat dels personatges i el disseny artístic general.
+### Lectura amb "les ulleres de Manovich"
+Aplicant la perspectiva de Manovich, aquest cas permet veure com l'evolució del programari consolida **la hibridació per sobre de la simple suma de capes**. No es tracta únicament de superposar un personatge dibuixat sobre un escenari generat en 3D, sinó d'integrar criteris d'enquadrament, il·luminació, profunditat i composició dins d'un entorn de programari on les diferents dimensions visuals es regulen conjuntament.
+
+Això connecta directament amb l'anàlisi que Manovich feia sobre **el programari de composició i manipulació visual** (com *After Effects* en el seu estudi), on el cinema, el grafisme i l'animació es van anar unificant sota una mateixa lògica de capes, paràmetres i eines digitals. Avui, amb produccions cinematogràfiques de gran pressupost i fluxos de treball digitals avançats, la **transcodificació entre dades espacials, configuracions de càmera, tractament de llum i composició final permet construir espais vertiginosos que mantenen una identitat visual reconeixible. Alhora, les frontisses entre "fer cinema", "animar" i "compondre digitalment" queden encara més difuminades dins del mateix pipeline del programari.
+
+Recurs multimèdia suggerit: [Enllaç al tràiler Kimetsu no Yaiba: The Movie – Infinity Castle (ufotable).](https://www.youtube.com/watch?v=7iB1HmBmg0s)
+
+### Comparativa i conclusió crítica
+
+Tant el **VTubing** com ***Kimetsu no Yaiba: The Movie - Infinity Castle*** mostren que la hibridació descrita per Lev Manovich no s'ha esgotat, sinó que s'ha diversificat. El punt de trobada entre tots dos és que el programari actua com l'espai on es reconfiguren les relacions entre imatge, moviment i llenguatge visual, superant la simple juxtaposició de mitjans.
+
+La diferència principal, però, rau en el moment i el règim d'interacció del programari. El VTubing encarna una **hibridació en temps real, oberta i participativa**: el resultat es configura en directe a partir de la captura de l'intèrpret i de la resposta de la comunitat, amb una variabilitat constant i immediata. En canvi, Infinity Castle representa una **hibridació de producció cinematogràfica i composició visual**: el treball del programari es concentra a articular un espai, una càmera i un conjunt de capes per oferir una obra audiovisual tancada i d'alt impacte escènic.
+
+La meva conclusió personal és que, avui dia, el programari no només determina com es fabriquen les imatges, sinó quins tipus de relació establim amb elles: ja sigui dialogant en directe amb un avatar a través d'una interfície o submergint-nos en la coreografia visual d'una gran producció animada. Comprendre aquestes hibridacions ens ajuda a mirar la cultura digital no com una moda superficial, sinó com una transformació profunda de les eines i els llenguatges amb què pensem i compartim el món.
+
 
 
 ### Referencias y Bibliografía
+· Manovich, L. (2013). El software toma el mando. Editorial UOC. 
 
-* Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
+· [¿Qué es un VTuber? Significado y cómo funciona | MyVTuber](https://myvtuber.com/es/what-is-a-vtuber/)
+
+· [Vtubers, el nudo de la cultura pop japonesa | Nippon.com](https://www.nippon.com/es/articles/-/40032)
+
+· [¿Qué es un VTuber? La moda japonesa que ha cautivado a miles de espectadores rompe récords en YouTube](https://www.3djuegos.com/tecnologia/noticias/que-vtuber-moda-japonesa-que-ha-cautivado-a-miles-espectadores-rompe-records-youtube)
+
+· [El “Efecto Ufotable”: Cómo Demon Slayer está humillando a los blockbusters de Hollywood con tecnología propia](https://www.fayerwayer.com/entretenimiento/2026/04/22/el-efecto-ufotable-como-demon-slayer-esta-humillando-a-los-blockbusters-de-hollywood-con-tecnologia-propia/)
+
+· [Asi se hizo el CASTILLO INFINITO : La animación "mas dificil" del anime](https://www.youtube.com/watch?v=goIMkNJCZmI)
 
 
 ----
