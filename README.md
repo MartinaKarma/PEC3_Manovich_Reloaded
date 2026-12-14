@@ -36,7 +36,7 @@ El format es basa en la **transcodificació** i el **metamèdia**: els gestos i 
 ### Mirada personal i multimèdia
 Com a espectadora, el que em resulta més fascinant (i alhora més ambigu) del VTubing és la tensió entre **artificialitat i proximitat**. D'una banda, el personatge és un constructe gràfic i tecnològic evident; d'altra banda, la continuïtat de la veu, l'humor i l'escolta activa al xat genera un vincle molt proper amb el fandom. Tanmateix, aquesta mediació del programari també pot suavitzar els límits de l'autenticitat i reforçar dinàmiques d'atenció i comunitat molt lligades a l'economia de les plataformes.
 
-Recurs multimèdia suggerit: [Exemple de com la Vtuber akayaps va fer-se el seu primer model](https://www.youtube.com/watch?v=AbIo8aKN4fA) (per consultar el funcionament de l'animació en capes de personatges 2D) i [Enllaç a IronMouse, guanyadora del premi de VTubing del 2026](https://www.twitch.tv/ironmouse) (com a exemple de vtuber famosa).
+Recurs multimèdia referencia: [Exemple de com la Vtuber akayaps va fer-se el seu primer model](https://www.youtube.com/watch?v=AbIo8aKN4fA) (per consultar el funcionament de l'animació en capes de personatges 2D) i [Enllaç a IronMouse, guanyadora del premi de VTubing del 2026](https://www.twitch.tv/ironmouse) (com a exemple de vtuber famosa).
 
 ## Cas 2: Animació híbrida 2D/3D a l'anime contemporani (*Kimetsu no Yaiba: The Movie – Infinity Castle*)
 
@@ -50,7 +50,7 @@ Aplicant la perspectiva de Manovich, aquest cas permet veure com l'evolució del
 
 Això connecta directament amb l'anàlisi que Manovich feia sobre **el programari de composició i manipulació visual** (com *After Effects* en el seu estudi), on el cinema, el grafisme i l'animació es van anar unificant sota una mateixa lògica de capes, paràmetres i eines digitals. Avui, amb produccions cinematogràfiques de gran pressupost i fluxos de treball digitals avançats, la **transcodificació entre dades espacials, configuracions de càmera, tractament de llum i composició final permet construir espais vertiginosos que mantenen una identitat visual reconeixible. Alhora, les frontisses entre "fer cinema", "animar" i "compondre digitalment" queden encara més difuminades dins del mateix pipeline del programari.
 
-Recurs multimèdia suggerit: [Enllaç al tràiler Kimetsu no Yaiba: The Movie – Infinity Castle (ufotable).](https://www.youtube.com/watch?v=7iB1HmBmg0s)
+Recurs multimèdia referencia: [Enllaç al tràiler Kimetsu no Yaiba: The Movie – Infinity Castle (ufotable).](https://www.youtube.com/watch?v=7iB1HmBmg0s)
 
 ### Comparativa i conclusió crítica
 
