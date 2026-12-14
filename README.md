@@ -12,7 +12,7 @@ Data: 14 de Decembre de 2026
 Llicència: CC BY-SA 4.0
 
 
-![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
+![Cultura Digital]([https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png](https://animanga.fandom.com/es/wiki/Kimetsu_no_Yaiba?file=Demon_Slayer_Kimetsu_no_Yaiba.jpg)) 
 
 
 
