@@ -14,6 +14,8 @@ Llicència: CC BY-SA 4.0
 
 ![Cultura Digital](https://static.wikia.nocookie.net/manga/images/9/9e/Demon_Slayer_Kimetsu_no_Yaiba.jpg/revision/latest?cb=20240701193934&path-prefix=es) 
 
+Imatge de: [animanga.fandom.com](https://animanga.fandom.com/es/wiki/Kimetsu_no_Yaiba)
+
 
 
 ## Introducció general
